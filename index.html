@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartScholar SL - Learning for All</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="scholar-header">
+            <div class="user-meta">
+                <h2>Hello, <span>Learner!</span></h2>
+                <p>Knowledge is Power</p>
+            </div>
+            <div class="points-badge">
+                <i class="fa-solid fa-star"></i> <span id="userPoints">120</span>
+            </div>
+        </header>
+
+        <main class="content">
+            <div class="progress-card">
+                <div class="prog-info">
+                    <h3>Your Progress</h3>
+                    <span id="progText">40%</span>
+                </div>
+                <div class="main-progress-bar">
+                    <div id="progFill" class="fill" style="width: 40%;"></div>
+                </div>
+            </div>
+
+            <section class="lesson-section">
+                <h3>Current Lessons</h3>
+                <div id="lessonList" class="lesson-list">
+                    </div>
+            </section>
+        </main>
+
+        <nav class="bottom-nav">
+            <div class="nav-item active"><i class="fa-solid fa-book-open"></i></div>
+            <div class="nav-item"><i class="fa-solid fa-video"></i></div>
+            <div class="nav-item"><i class="fa-solid fa-trophy"></i></div>
+            <div class="nav-item"><i class="fa-solid fa-user-graduate"></i></div>
+        </nav>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
